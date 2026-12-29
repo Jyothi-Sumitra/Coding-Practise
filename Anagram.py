@@ -6,15 +6,12 @@
 # Example 1:
 # Sample Input: a = "ABCD", b = "DABC"
 # Sample Output: True
-
-# Explanation:
-# Anagrams are strings with the same character content, and the characters' frequency (or number) are also the same.
+def is_anagram(a,b):
+    if sorted(a) == sorted(b):
+        print(True)
+    else:
+        print(False)
 
 a=input()
 b=input()
-sorted_a=sorted(a)
-sorted_b=sorted(b)
-if sorted_a == sorted_b:
-    print(True)
-else:
-    print(False)
+is_anagram(a,b)
